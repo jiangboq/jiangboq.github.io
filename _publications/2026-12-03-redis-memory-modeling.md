@@ -6,7 +6,6 @@ permalink: /publication/redis-memory-modeling
 excerpt: "A Mechanism-Driven Memory Estimation Model for Redis Vector Indexes"
 date: 2026-12-03
 venue: "Preprint"
-paperurl: "https://username.github.io/files/Redis_Memory_Estimation_20261203.pdf"
 citation: 'Jiangbo Qiu (2026). A Mechanism-Driven Memory Estimation Model for Redis Vector Indexes. Preprint.'
 ---
 
