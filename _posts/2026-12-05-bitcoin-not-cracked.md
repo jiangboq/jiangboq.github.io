@@ -12,8 +12,6 @@ tags:
   - Cybersecurity
 ---
 
-# Bitcoin Has Not Been Cracked: Understanding Quantum Computing and the Future of Cryptography
-
 Recent warnings from major technology companies about the urgent need to migrate to post-quantum cryptography (PQC) have raised concerns about the security of Bitcoin.
 
 Has Bitcoin's underlying cryptography been broken? Will advances in quantum computing make Bitcoin obsolete?
