@@ -1,7 +1,7 @@
 ---
 layout: archive
 title: "Talks & Professional Engagement"
-permalink: /talks/
+permalink: /talks/talks.md
 author_profile: true
 ---
 
