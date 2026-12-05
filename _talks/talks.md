@@ -1,7 +1,7 @@
 ---
 layout: archive
 title: "Talks & Professional Engagement"
-permalink: /talks/talks.md
+permalink: /talks/usc-career-talk
 author_profile: true
 ---
 
