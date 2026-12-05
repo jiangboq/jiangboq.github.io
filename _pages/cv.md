@@ -11,35 +11,23 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* MS of AI, University of Texas at Ausitin, Aug 2026 - present
+* MS of EE, University of Southern California, Jan 2014 - Dec 2015
+* B.S. Huazhong University of Science and Technology Sep 2009 - Jun 2013
 
 Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* Mar 2024 - Apr 2026: Staff Software Engineer, Lead Developer
+  * ServiceNow, Inc
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+* Nov 2019 - Mar 2024: Senior Software Engineer
+  * ServiceNow, Inc
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* Feb 2016 - Nov 2019: Software Engineer
+  * GovernmentJobs.com, Inc
+
+* June 2016 - Dec 2016: Software Engineer Internship
+  * GovernmentJobs.com, Inc
 
 Publications
 ======
