@@ -1,4 +1,12 @@
-# Teaching
+---
+title: "Math for AI: Essential Mathematics for Software Engineers"
+collection: teaching
+type: "Open-Source Textbook"
+permalink: /teaching/math-for-ai
+venue: "Independent Educational Project"
+date: 2026-12-05
+location: "Online"
+---
 
 ## Practical Math for AI
 
