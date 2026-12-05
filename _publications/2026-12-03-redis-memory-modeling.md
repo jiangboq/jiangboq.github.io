@@ -41,6 +41,7 @@ vector indexing.
 
 - [Redis Index Memory Estimation V1.0](/files/Redis_Memory_Estimation_20261203.pdf)
 - [Redis Index Memory Estimation V1.1](/files/Redis_Memory_Estimation_20261204.pdf)
+- [Benchmark Repo Link](https://github.com/jiangboq/redis-vector-search)
 
 ## Publication Status
 
