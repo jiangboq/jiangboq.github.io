@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Talks & Professional Engagement"
+title: "USC Viterbi Career Events Series"
 permalink: /talks/usc-career-talk
 author_profile: true
 ---
